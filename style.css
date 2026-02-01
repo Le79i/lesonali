@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, 
+        #fff0f5 0%,
+        #ffe4e8 50%,
+        #ffd6d9 100%
+    );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cute-box {
+    width: 400px;
+    height: auto; /* Changed to auto height for buttons */
+    min-height: 300px; /* Minimum height */
+    background: white;
+    border-radius: 25px;
+    border: 2px solid #B76E79;
+    box-shadow: 
+        0 0 15px rgba(183, 110, 121, 0.5),
+        0 10px 30px rgba(255, 107, 107, 0.2),
+        0 5px 15px rgba(255, 182, 193, 0.3),
+        inset 0 0 10px rgba(183, 110, 121, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    padding: 20px; /* Add padding for buttons */
+}
+
+.cute-box:hover {
+    transform: translateY(-5px);
+    border-color: #C08081;
+    box-shadow: 
+        0 0 25px rgba(183, 110, 121, 0.7),
+        0 15px 35px rgba(255, 107, 107, 0.25),
+        0 8px 20px rgba(255, 182, 193, 0.35),
+        inset 0 0 15px rgba(183, 110, 121, 0.15);
+}
+
+.message {
+    text-align: center;
+    padding: 10px;
+}
+
+.main-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #B76E79;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(183, 110, 121, 0.2);
+}
+
+.question {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #B76E79;
+    margin-top: 5px;
+    margin-bottom: 30px; /* Space before buttons */
+    text-shadow: 2px 2px 4px rgba(183, 110, 121, 0.2);
+}
+
+/* Buttons container */
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between buttons */
+    margin-top: 20px;
+}
+
+/* YES box style - size depends on text */
+.yes-box {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    background: #B76E79; /* Rose gold background */
+    padding: 15px 40px; /* Padding creates box size */
+    border-radius: 15px; /* Rounded corners */
+    border: 2px solid #B76E79;
+    box-shadow: 
+        0 0 10px rgba(183, 110, 121, 0.4),
+        0 5px 15px rgba(183, 110, 121, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px; /* Minimum width */
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect for YES boxes */
+.yes-box:hover {
+    background: #C08081; /* Lighter rose gold */
+    border-color: #C08081;
+    transform: translateY(-3px);
+    box-shadow: 
+        0 0 15px rgba(183, 110, 121, 0.6),
+        0 8px 20px rgba(183, 110, 121, 0.3);
+}
+/* ... keep all previous code ... */
+
+/* YES box style with cute cartoon font */
+.yes-box {
+    font-family: 'Comic Neue', cursive; /* Cute cartoon font */
+    font-size: 2.2rem; /* Slightly larger */
+    font-weight: bold;
+    color: white;
+    background: #B76E79;
+    padding: 15px 40px;
+    border-radius: 15px;
+    border: 2px solid #B76E79;
+    box-shadow: 
+        0 0 10px rgba(183, 110, 121, 0.4),
+        0 5px 15px rgba(183, 110, 121, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px; /* Add some letter spacing for cuteness */
+}
+
+.yes-box:hover {
+    background: #C08081;
+    border-color: #C08081;
+    transform: translateY(-3px);
+    box-shadow: 
+        0 0 15px rgba(183, 110, 121, 0.6),
+        0 8px 20px rgba(183, 110, 121, 0.3);
+}
